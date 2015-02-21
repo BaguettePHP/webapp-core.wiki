@@ -1,1 +1,1 @@
-Welcome to the Baguette wiki!
+Baguette is a PHP web framework like reinvented wheel.
